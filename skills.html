@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f3eadc">
+    <title>Skills — Tech com o mano duds</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+        <header class="site-header">
+            <p class="site-name">tech com o mano <span>duds.</span></p>
+            <nav class="site-nav" aria-label="Navegação principal">
+                <a href="index.html">Home</a>
+                <a href="skills.html" aria-current="page">Skills</a>
+            </nav>
+            <small>Eduardo Pires</small>
+        </header>
+        <main class="skills-main">
+            <h1>Skills</h1>
+            <p class="skills-lead">Skills que uso e recomendo.</p>
+
+            <article class="skill-card" aria-labelledby="ponytail-title">
+                <div class="skill-heading">
+                    <span class="section-number">01 /</span>
+                    <h2 id="ponytail-title">Ponytail</h2>
+                    <p class="skill-author">Criado por <a href="https://github.com/DietrichGebert">Dietrich Gebert</a></p>
+                    <p class="skill-repo">Repositório: <a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail ↗</a></p>
+                </div>
+                <img class="skill-art" src="assets/ponytail-personagem.png" alt="Personagem da Ponytail com óculos e cabelo preso" width="748" height="582" loading="lazy" decoding="async">
+                <div class="skill-description">
+                    <p>Comecei a usar essa skill há alguns meses e, sinceramente, ela me parece o tipo de coisa que a gente incorpora ao trabalho sem nem perceber.</p>
+                    <p>Em comparação com quando comecei a programar com IA, sinto que a qualidade do código melhorou muito. Hoje consigo entender melhor o que a IA está fazendo: ela deixa de inventar milhares de features quando o pedido é mais direcionado.</p>
+                    <p>No geral, a Ponytail é versátil e reforça a ideia de fazer só o necessário. Essa mentalidade me parece cada vez mais útil conforme aprendo a modelar meus sistemas de forma mais direta. Uma “simples” tela de login, por exemplo, envolve definir como será a autenticação, o hash das senhas, o rate limiting e as revisões do código para evitar falhas como SQL injection. Pedir apenas “faça uma tela de login” deixa todas essas decisões em aberto.</p>
+                </div>
+            </article>
+
+            <article class="skill-card" aria-labelledby="pstack-title">
+                <div class="skill-heading">
+                    <span class="section-number">02 /</span>
+                    <h2 id="pstack-title">pstack-claude</h2>
+                    <p class="skill-author">PStack original: Lauren Tan</p>
+                    <p class="skill-author">Adaptação: Michael Denyer</p>
+                    <p class="skill-repo">Repositório: <a href="https://github.com/michael-denyer/pstack-claude">michael-denyer/pstack-claude ↗</a></p>
+                </div>
+                <img class="skill-art" src="assets/personagem-batata-doce-hd.webp" alt="Personagem ilustrada com óculos segurando uma batata-doce assada" width="1254" height="1254" loading="lazy" decoding="async">
+                <div class="skill-description">
+                    <p>Uma adaptação do <a href="https://github.com/cursor/plugins/tree/main/pstack">PStack</a>, criado para o Cursor, que leva suas skills para Claude Code, Codex e outros agentes.</p>
+                    <p>Eu utilizo apenas os modelos da OpenAI para programar (continuo desgostando do Elon Musk; é só pq eu sinto que o chat tem um limite de uso maior que o Claude XD). Por isso, tenho que optar por utilizar uma versão adaptada do pstack da Lauren Tan (criado para o Cursor e, posteriormente, adicionado ao Claude Code).</p>
+                    <p>Em geral, é um canivete suíço que utilizo para quaisquer fins de produção de código para backend. Funciona com um roteador de skills chamado poteto mode, que monta workflows diferentes com base nos propósitos que você tem. Sei que existem diversos outros conjuntos de skills no mercado voltados para o desenvolvimento de software, como o superpowers, as skills do Matt Pocock e outras tantas que encontramos no mar vasto do GitHub.</p>
+                    <p>As funcionalidades que eu mais gosto são:</p>
+                    <ol>
+                        <li><strong>How:</strong> utilizado para entender melhor como algo funciona dentro do código.</li>
+                        <li><strong>fix-root-causes:</strong> utilizo muito quando preciso fazer alguma correção, pois ele segue uma lógica de não apenas tapar o buraco, mas entender de onde o problema vem.</li>
+                        <li><strong>model-the-domain:</strong> melhora a modelagem do sistema e direciona o agente a utilizar estruturas de dados para otimização.</li>
+                        <li><strong>prove-it-works:</strong> ao finalizar uma tarefa, comprova/testa se o que o agente escreveu está funcionando como deveria.</li>
+                    </ol>
+                    <p>Existem algumas outras funcionalidades, mas esse parágrafo já está ficando um pouco longo. Um conselho: estudem as metodologias já existentes e busquem entender se elas funcionam pra vocês. Caso não funcionem, criem as suas próprias e dediquem tempo a ter algo autoral (ainda vou trazer algo sobre o meu SDD - State driven development).</p>
+                </div>
+            </article>
+
+            <article class="skill-card" aria-labelledby="teach-title">
+                <div class="skill-heading">
+                    <span class="section-number">03 /</span>
+                    <h2 id="teach-title">teach</h2>
+                    <p class="skill-author">Criado por <a href="https://github.com/mattpocock">Matt Pocock</a></p>
+                    <p class="skill-repo">Repositório: <a href="https://github.com/mattpocock/skills/tree/main/skills/productivity/teach">teach ↗</a></p>
+                </div>
+                <img class="skill-art" src="assets/matt-pocock.png" alt="Retrato de Matt Pocock" width="698" height="748" loading="lazy" decoding="async">
+                <div class="skill-description">
+                    <p>A skill teach transforma uma pasta dedicada num espaço de estudo que continua de uma sessão pra outra. Ao usar <code>/teach</code>, você define o que quer aprender, reúne fontes confiáveis e recebe lições curtas em HTML.</p>
+                    <p>Ela também guarda o que você já aprendeu para ajudar a escolher os próximos passos. A ideia é estudar um tema aos poucos, praticar e conseguir retomar de onde parou.</p>
+                    <p>Acho que não poderia faltar uma skill do mago do TypeScript kkkkkkkk. Bom, comecei a utilizar essa skill para estudar para a minha P3 de Estrutura de Dados e, até agora, me sinto satisfeito.</p>
+                    <p>A funcionalidade de montar uma estrutura para a aprendizagem é muito interessante, ainda mais pensando em fazer isso dentro de um vault do Obsidian. Em geral, ela cria um objetivo e tem uma metodologia clara de acompanhamento.</p>
+                    <p>Ele possui outras skills que gosto bastante, como o grill-me-with-docs (sou um pouco obcecado por documentação quando estou codando) e algumas que ainda vou testar, como o to-questionnaire, tdd, to-spec e outras.</p>
+                    <p>Agora, falando mais um pouco sobre o Matt em si, ele possui um canal no YouTube em que traz explicações sobre a maioria das suas skills. Ele também tem um "curso" chamado <a href="https://www.aihero.dev/skills/subscribe">AI Hero Dev</a>, que chega como uma newsletter no seu e-mail.</p>
+                    <p>Vale mencionar também que temos skills semelhantes produzidas por um brasileiro, o <a href="https://github.com/YudiG12/ganeko-skills">Yudi Ganeko</a>, que é um dos caras do cenário nacional de tecnologia e IA que eu curto muito acompanhar.</p>
+                </div>
+            </article>
+        </main>
+    </div>
+</body>
+</html>
