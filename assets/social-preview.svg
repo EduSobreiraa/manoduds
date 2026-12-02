@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627">
+  <rect width="1200" height="627" fill="#f3eadc"/>
+  <text x="80" y="100" fill="#a34a30" font-family="Menlo, Monaco, monospace" font-size="25" font-weight="700" letter-spacing="3">EDUARDO PIRES / BLOG</text>
+  <text x="76" y="250" fill="#27374a" font-family="Menlo, Monaco, monospace" font-size="82" font-weight="800" letter-spacing="-6">tech com o</text>
+  <text x="76" y="355" fill="#27374a" font-family="Menlo, Monaco, monospace" font-size="82" font-weight="800" letter-spacing="-6">mano duds.</text>
+  <g transform="translate(866 165) scale(3.5)">
+    <rect width="64" height="64" rx="13" fill="#fff"/>
+    <circle cx="30" cy="35" r="10.5" fill="none" stroke="#27374a" stroke-width="7"/>
+    <path d="M43 14V46" fill="none" stroke="#27374a" stroke-width="7" stroke-linecap="round"/>
+    <path d="M22 56H43" fill="none" stroke="#a34a30" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <path d="M80 476H1120" stroke="#dddcd6" stroke-width="2"/>
+  <text x="80" y="536" fill="#5e6b78" font-family="Menlo, Monaco, monospace" font-size="24">IA · desenvolvimento · segurança</text>
+</svg>
